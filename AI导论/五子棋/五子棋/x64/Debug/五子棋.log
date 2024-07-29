@@ -1,0 +1,4 @@
+﻿  fuction.cpp
+F:\作业\code\AI导论\五子棋\五子棋\another.h(1,1): warning C4828: 文件包含在偏移 0x232 处开始的字符，该字符在当前源字符集中无效(代码页 936)。
+F:\作业\code\AI导论\五子棋\五子棋\fuction.cpp(53): warning C4715: “start”: 不是所有的控件路径都返回值
+  五子棋.vcxproj -> F:\作业\code\AI导论\五子棋\x64\Debug\五子棋.exe
